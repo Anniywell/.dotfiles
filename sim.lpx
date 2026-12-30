@@ -3,6 +3,7 @@
 #!author = Loon
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Windows_11.png
 #!system = macOS
+#!type = parser
 
 [General]
 include-tun = 10.64.23.210/32,10.174.76.181/32,10.224.137.236/32,10.155.208.190/32
