@@ -1,0 +1,31 @@
+#!name = 超级SIM代理插件
+#!desc = 通过办公电脑代理超级SIM
+#!author = Loon
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Windows_11.png
+#!system = macOS
+
+[General]
+include-tun = 10.64.23.210/32,10.174.76.181/32,10.224.137.236/32,10.155.208.190/32
+
+[Proxy]
+办公电脑 = Socks5,172.20.208.199,31080,q,"wellQ"
+
+[Rule]
+IP-CIDR,100.72.1.211/32,办公电脑,no-resolve
+IP-CIDR,10.64.23.210/32,办公电脑,no-resolve
+IP-CIDR,10.174.76.181/32,办公电脑,no-resolve
+IP-CIDR,10.224.137.236/32,办公电脑,no-resolve
+IP-CIDR,10.155.208.190/32,办公电脑,no-resolve
+IP-CIDR,45.125.24.6/32,办公电脑,no-resolve
+DOMAIN-WILDCARD,*.ccops.cmecloud.cn,办公电脑
+DOMAIN-WILDCARD,ccops-*.cmecloud.cn,办公电脑
+DOMAIN-SUFFIX,cmss.cmcc,办公电脑
+DOMAIN-SUFFIX,hq.cmcc,办公电脑
+
+[Rewrite]
+
+[Host]
+
+[Script]
+
+[Mitm]
